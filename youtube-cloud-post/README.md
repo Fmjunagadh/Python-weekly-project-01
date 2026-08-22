@@ -65,7 +65,9 @@ assets/brand/logo.png                       Channel logo (postbox + pom-pom hat 
 assets/brand/channel_banner.png             Channel art, "NEW DELIVERY EVERY FRIDAY"
 assets/characters/character_sheet.png       Tara + Tashi turnarounds — the model reference
 assets/keyart/cloud_valley_keyart.png       The world, for the pitch deck and banner
-assets/thumbnails/EP00..EP10_thumbnail.png  11 publish-ready 16:9 thumbnails
+assets/thumbnails/EP00..EP10_thumbnail.jpg  11 publish-ready thumbnails (1280x720 JPG)
+assets/shots/*.jpg                          9 text-free story stills for the trailer
+video/EP00_channel_trailer_animatic.mp4     The 43-second trailer, assembled and watchable
 audio/trailer_narration_full.mp3            Recorded 60-second trailer voiceover
 audio/short_hook_01..05.mp3                 Recorded hook lines for the Shorts cuts
 ```
@@ -73,6 +75,20 @@ audio/short_hook_01..05.mp3                 Recorded hook lines for the Shorts c
 Export sizes and the model-sheet rules are in [`assets/README.md`](assets/README.md).
 
 ---
+
+## Watch the trailer
+
+`video/EP00_channel_trailer_animatic.mp4` is a real, finished 43-second animatic: the story
+stills with slow Ken Burns moves, cross-fades and the recorded voiceover, mastered to −14 LUFS.
+It is the thing you show people — a distributor, a collaborator, your own family — before a
+single frame is animated. Rebuild it any time after changing the artwork:
+
+```bash
+python youtube-cloud-post/tools/build_trailer.py
+```
+
+Edit the `SHOTS` list at the top of that script to re-time it; each entry carries its image,
+duration, camera move and the narration line it sits under.
 
 ## The publishing tool
 

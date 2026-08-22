@@ -7,14 +7,15 @@ brand/logo.png                    Channel logo (postbox + pom-pom hat + cloud)
 brand/channel_banner.png          Channel art — "NEW DELIVERY EVERY FRIDAY"
 characters/character_sheet.png    Tara + Tashi turnarounds — THE model reference
 keyart/cloud_valley_keyart.png    The world, for the pitch deck and banner backgrounds
-thumbnails/EP00..EP10_*.png       11 publish-ready 16:9 thumbnails
+thumbnails/EP00..EP10_*.jpg       11 publish-ready thumbnails, 1280x720, all under 400 KB
+shots/*.jpg                       Text-free story stills used to build the trailer animatic
 ```
 
 ## Export sizes before uploading
 
 | Asset | Size | Notes |
 |---|---|---|
-| Thumbnail | 1280 × 720, < 2 MB, JPG or PNG | Check legibility at **120 × 68** before you upload |
+| Thumbnail | 1280 × 720, < 2 MB, JPG or PNG | Already exported as JPG — the original PNGs were 2.2–2.8 MB, over YouTube's 2 MB limit. Check legibility at **120 × 68** before uploading. |
 | Channel banner | 2560 × 1440, safe area 1546 × 423 centred | All text must sit inside the safe area |
 | Profile picture | 800 × 800, circular crop | Crop the logo to just the postbox + hat — the wordmark won't read at 48 px |
 | Video master | 1920 × 1080, 24 fps, H.264, −14 LUFS | 24 fps suits limited animation and hides pose-to-pose |

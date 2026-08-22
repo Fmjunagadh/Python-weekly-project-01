@@ -128,7 +128,7 @@ def parse_episode(path: Path) -> Episode | None:
     thumb = _field(text, "Thumbnail brief") or _field(text, "Thumbnail")
     quoted = re.search(r'\*\*"?([A-Z][A-Z !\'?]+)"?\*\*', thumb)
     ep.thumbnail_text = quoted.group(1).strip() if quoted else ""
-    ep.thumbnail_file = f"assets/thumbnails/EP{number:02d}_thumbnail.png"
+    ep.thumbnail_file = f"assets/thumbnails/EP{number:02d}_thumbnail.jpg"
 
     ep.tags = DEFAULT_TAGS + [w for w in (ep.guest.split()[:1] or []) if w.isalpha()]
     return ep
