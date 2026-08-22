@@ -25,6 +25,8 @@ for exactly where the line is and how this stays on the right side of it.
 | 5 | [`docs/04_production_pipeline.md`](docs/04_production_pipeline.md) | How to ship one episode a week solo |
 | 6 | [`docs/05_publishing_calendar.md`](docs/05_publishing_calendar.md) | Week-by-week upload schedule and copy bank |
 | 7 | [`docs/06_compliance_checklist.md`](docs/06_compliance_checklist.md) | Made-for-Kids / COPPA / safety gate — read before publishing |
+| 8 | [`docs/07_music_and_sound.md`](docs/07_music_and_sound.md) | Theme spec, character motifs, scoring rules, 3 song lyrics |
+| 9 | [`assets/README.md`](assets/README.md) | Export sizes, model-sheet rules, art continuity notes |
 
 ---
 
@@ -59,10 +61,16 @@ for exactly where the line is and how this stays on the right side of it.
 ## Assets included
 
 ```
-assets/characters/character_sheet.png     Tara + Tashi turnarounds (production reference)
-assets/keyart/cloud_valley_keyart.png     The world, for the channel banner and pitch deck
-assets/thumbnails/EP01..EP08_thumbnail.png  Publish-ready 16:9 thumbnails
+assets/brand/logo.png                       Channel logo (postbox + pom-pom hat + cloud)
+assets/brand/channel_banner.png             Channel art, "NEW DELIVERY EVERY FRIDAY"
+assets/characters/character_sheet.png       Tara + Tashi turnarounds — the model reference
+assets/keyart/cloud_valley_keyart.png       The world, for the pitch deck and banner
+assets/thumbnails/EP00..EP10_thumbnail.png  11 publish-ready 16:9 thumbnails
+audio/trailer_narration_full.mp3            Recorded 60-second trailer voiceover
+audio/short_hook_01..05.mp3                 Recorded hook lines for the Shorts cuts
 ```
+
+Export sizes and the model-sheet rules are in [`assets/README.md`](assets/README.md).
 
 ---
 
@@ -86,7 +94,10 @@ wall"; the rest are scheduled weekly on Fridays.
 
 ## Still to make
 
-- Thumbnails for EP09 and EP10, plus the channel banner and logo
-- The theme (15 s) and the song *"Up, Up, Little Light"* (lyrics in EP08)
-- Storyboard panels for each wow shot
-- The animation itself — see `docs/04_production_pipeline.md` for the tier to start at
+- **The music.** Lyrics and full specs are written (`docs/07_music_and_sound.md`); the theme,
+  the three songs and the SFX library still need recording.
+- **Storyboard panels** for each wow shot (the thumbnails double as a first pass).
+- **One art fix:** the EP10 thumbnail shows Tashi with a visible mouth, which breaks his model
+  rule — see the continuity note in `assets/README.md`.
+- **The animation itself** — `docs/04_production_pipeline.md` recommends starting at tier T1
+  (animatic-plus, ~18 h per episode) and remastering your best performers later.
