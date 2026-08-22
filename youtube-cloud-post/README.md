@@ -76,19 +76,34 @@ Export sizes and the model-sheet rules are in [`assets/README.md`](assets/README
 
 ---
 
-## Watch the trailer
+## Watch it / upload it
 
-`video/EP00_channel_trailer_animatic.mp4` is a real, finished 43-second animatic: the story
-stills with slow Ken Burns moves, cross-fades and the recorded voiceover, mastered to −14 LUFS.
-It is the thing you show people — a distributor, a collaborator, your own family — before a
-single frame is animated. Rebuild it any time after changing the artwork:
+Three finished, downloadable MP4s live in `video/` — real renders with voiceover, Ken Burns
+moves, cross-fades and audio mastered to −14 LUFS:
+
+| File | Format | Length | Use |
+|---|---|---|---|
+| `EP00_channel_trailer_animatic.mp4` | 1920×1080 | 0:43 | The pinned channel trailer |
+| `EP01_animatic_1080p.mp4` | 1920×1080 | 0:42 | EP01 animatic — cold open → wow shot → the turn |
+| `EP01_short_vertical.mp4` | 1080×1920 | 0:42 | The same cut as a YouTube Short |
+
+Upload settings for all three: **Made for Kids = YES**, thumbnail from `assets/thumbnails/`,
+title and description from `publishing/`.
 
 ```bash
-python youtube-cloud-post/tools/build_trailer.py
+python youtube-cloud-post/tools/build_trailer.py                  # rebuild the trailer
+python youtube-cloud-post/tools/build_animatic.py --episode 1     # rebuild both EP01 cuts
+python youtube-cloud-post/tools/build_animatic.py --episode 1 --only vertical
 ```
 
-Edit the `SHOTS` list at the top of that script to re-time it; each entry carries its image,
-duration, camera move and the narration line it sits under.
+To animatic another episode, add an `Episode(...)` entry to the `EPISODES` dict in
+`tools/build_animatic.py`: a list of `Shot`s (image, seconds, camera move) and a list of
+`Line`s (voiceover file, absolute start time). Everything else is automatic.
+
+**A note on what these are.** They are *animatics* — moving stills with a narrator, made to be
+watchable now. The finished episodes are near-wordless with music and sound design and no
+narrator at all (see `docs/03_series_bible.md §4`). The narration exists so the animatic can
+carry itself before the score is written.
 
 ## The publishing tool
 

@@ -51,3 +51,14 @@ Whichever you choose, write it into `docs/03_series_bible.md` so it never drifts
 4. Max 3 words, 200 pt+, white with a heavy dark outline, bottom-left
 5. Coral-red 24 px border on every thumbnail
 6. It must honestly depict something that happens in the video
+
+## Shorts framing
+
+`tools/build_animatic.py` builds the vertical cut by placing the full 16:9 frame over a blurred,
+darkened copy of itself, so no composition is ever cropped away. The trade-off is that the picture
+occupies about a third of the tall frame.
+
+For future episodes, generate **dedicated 9:16 artwork** for the two or three shots you intend to
+cut as Shorts — a portrait framing of the wow shot will always beat a letterboxed landscape one on
+retention. Keep the tiny-Tara/giant-Tashi scale gag inside the middle 60% of the tall frame, clear
+of the title and the action bar.

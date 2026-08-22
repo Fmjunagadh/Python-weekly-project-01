@@ -2,3 +2,4 @@
 # generated preview artefacts are committed intentionally (small); ignore scratch
 *.pyc
 __pycache__/
+.cache/
