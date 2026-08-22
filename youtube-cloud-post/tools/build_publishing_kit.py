@@ -95,7 +95,7 @@ def _table_value(text: str, key: str) -> str:
 def _field(text: str, label: str) -> str:
     """Grab a `**Label:** value` block, including any wrapped continuation lines."""
     match = re.search(
-        rf"^\*\*{re.escape(label)}[^:*\n]*:\*\*\s*(.+?)(?=\n\s*\n|\Z)",
+        rf"^\*\*{re.escape(label)}[^:*\n]*:\*\*\s*(.+?)(?=\n\s*\n|\n\*\*[^\n*]{{1,40}}:\*\*|\Z)",
         text,
         re.MULTILINE | re.DOTALL,
     )
