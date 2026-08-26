@@ -1,14 +1,30 @@
-# THE MESSAGES FROM APARTMENT 9B — COMPLETE SYNCED SERIES
+# THE MESSAGES FROM APARTMENT 9B
 ## 24 interlinked 8-second Google Flow micro-episodes (Seasons 1–3)
 
-This is the **single, corrected, canonical file** for the Apartment 9B universe. Every
-previous Apartment 9B micro-episode prompt has been checked for continuity, gaps, and
-Flow policy errors, then rewritten here so the whole story flows from Episode 1 to
-Episode 24 with **no breaks and no contradictions**.
+This is the **one and only folder** for the *Messages From Apartment 9B* series. Every
+episode has been checked for continuity, gaps, and Flow policy errors, then written so
+the story runs from Episode 1 to Episode 24 with **no breaks and no contradictions**.
+All other Apartment 9B files have been removed.
 
 **How to use:** Copy one full prompt into Google Flow → set **8 seconds** and **9:16
-vertical** → generate (native audio) → upload in order. One prompt = one finished episode.
-Cost: ~12 credits per clip, so you can publish 4 episodes per day.
+vertical** → generate (native audio) → upload in order. **One prompt = one complete
+episode.**
+
+---
+
+## DURATION & DAILY CREDIT PLAN (your 50-credit budget)
+
+- **Every episode = 8 seconds.** 8 seconds is Flow's native maximum for a single
+  generation (the base choices are 4 / 6 / 8 seconds — there is no free 10-second option,
+  so keep every episode at 8). One 8-second clip = one finished episode.
+- **Cost:** ~12 credits per 8-second clip (as you've seen in Flow).
+- **Daily:** 50 credits → **4 episodes per day** (4 × 12 = 48, with 2 credits left over).
+- **Whole series:** 24 episodes ÷ 4 per day = **6 days** to complete everything.
+- Credits reset daily and do **not** roll over — so generate and publish 4 episodes every
+  day and don't leave credits unused.
+
+**Publish in order (no gaps):** Episode 1 → 2 → 3 … → 24. Each episode's opening picks up
+exactly where the previous one ended (see the Continuity Map below).
 
 ---
 
@@ -23,7 +39,7 @@ Cost: ~12 credits per clip, so you can publish 4 episodes per day.
 | **Gap:** Ep 7's trapped woman (Rosa) is never resolved on screen | Ep 8 | Ep 8 now shows a folded rescue blanket — Rosa was rescued; Eli's peace is the closing beat |
 | **Gap:** Ep 11's "child voice" felt like a live ghost after Eli's closure | Ep 11 | Changed to an **old cassette recording** in the archive — consistent with the series' phone/recording logic |
 | **Gap:** Static Line voices were muddled (woman→child→man→girl) | Eps 17–24 | Voices are now labeled consistently: the caller is Lucia; the older man (Ep 22) is an old station-worker's recording |
-| Conflicting Season 2 | n/a | The micro-series Season 2 is now **Floor Zero (mother arc)**. The old long-form draft's "10C/Nora" Season 2 is a separate, unused idea — ignore it for this series. |
+| Conflicting Season 2 | n/a | The micro-series Season 2 is now **Floor Zero (mother arc)**. The older "10C/Nora" draft idea is retired and no longer part of this series. |
 
 ---
 
