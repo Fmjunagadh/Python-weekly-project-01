@@ -28,6 +28,29 @@ exactly where the previous one ended (see the Continuity Map below).
 
 ---
 
+## YOUR FULL 6-DAY SCHEDULE — ALL 3 SEASONS
+
+Every episode is **8 seconds**, costs **~12 credits**, and one Flow generation = one
+finished episode. Generate and upload exactly 4 per day so you stay inside your 50-credit
+daily budget (48 used, 2 left over).
+
+| Day | Generate & upload | Season | Story arc |
+|---|---|---|---|
+| **Day 1** | Episodes 1–4 | Season 1 — Messages From Apartment 9B | The warning call, Eli's identity, the three knocks, the hidden key |
+| **Day 2** | Episodes 5–8 | Season 1 — Messages From Apartment 9B | The hidden door, the backpack, the trapped woman, the rescue & peace |
+| **Day 3** | Episodes 9–12 | Season 2 — Floor Zero | The new button, Floor Zero, the forgotten room, Maya's box |
+| **Day 4** | Episodes 13–16 | Season 2 — Floor Zero | Her mother's voice, the wall opens, the choice, home |
+| **Day 5** | Episodes 17–20 | Season 3 — The Static Line | The payphone, Platform 13, the last train, the empty seat |
+| **Day 6** | Episodes 21–24 | Season 3 — The Static Line | The girl in the window, Lucia's name, the tunnel door, the goodbye |
+
+**Total:** 24 episodes = 3 seasons = 6 days = ~288 credits total (48 per day, within your
+50/day). Credits do not roll over, so don't skip a day.
+
+**Season sizes (all identical):** Season 1 = 8 episodes (Days 1–2) · Season 2 = 8 episodes
+(Days 3–4) · Season 3 = 8 episodes (Days 5–6).
+
+---
+
 # 1. THE FIXES — what was wrong and what I corrected
 
 | Problem found | Episode(s) | Fix applied |
